@@ -2910,6 +2910,9 @@
     // Maximum number of lines of output to display before scrolling.
     // Set to 0 to disable output height limits.
     "output_max_height_lines": 0,
+    // Whether PNG plots of the session the plots pane follows are also shown
+    // inline under the code. When false, they appear only in the plots pane.
+    "inline_plots": false,
   },
   // Vim settings
   "vim": {
